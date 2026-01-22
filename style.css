@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER BACKGROUND */
+.main-header {
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://media.istockphoto.com/id/479977238/photo/table-setting-for-an-event-party-or-wedding-reception.jpg?s=612x612&w=0&k=20&c=yIKLzW7wMydqmuItTTtUGS5cYTmrRGy0rXk81AltdTA=") center/cover no-repeat;
+
+    height: 700px;
+}
+
+/* HEADER CONTAINER */
+.header-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 25px;
+
+    display: flex;
+    align-items: flex-start;  /* top */
+    justify-content: space-between;
+}
+
+/* LOGO AREA */
+.logo-area {
+    display: flex;
+}
+
+/* CLICKABLE LOGO */
+.logo-link {
+    display: flex;
+    flex-direction: column;   /* 👈 stack logo + text */
+    align-items: flex-start;  /* left aligned */
+    gap: 6px;
+
+    color: white;
+    text-decoration: none;
+}
+
+/* LOGO SIZE */
+.logo-area img {
+    height: 38px;
+    width: auto;
+}
+
+/* SITE NAME BELOW LOGO */
+.logo-link span {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+
+/* NAVBAR */
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #ffd700;
+}
+
+/* CONTENT */
+.content {
+    padding: 50px;
+    text-align: center;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .main-header {
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .navbar a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+
+    .logo-area span {
+        font-size: 18px;
+    }
+
+    .logo-area img {
+        height: 45px;
+    }
+	
+}
+
+/* SERVICES SECTION */
+.services-section {
+    padding: 60px 25px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.services-section h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+.services-section {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f7f7f7;
+}
+
+.services-section h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+ /* FLEX ROW CONTAINER */
+    .services-row {
+        display: flex;
+        flex-direction: row;       /* horizontal row */
+        flex-wrap: nowrap;         /* keep in single row */
+        gap: 20px;                 /* space between cards */
+        padding: 0 20px;
+        overflow-x: auto;          /* horizontal scroll if screen too small */
+        scrollbar-width: thin;
+    }
+
+    /* SERVICE CARD */
+    .service-card {
+        flex: 0 0 250px;           /* fixed width so cards don’t shrink */
+        background: #fff;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+        transition: transform 0.3s;
+    }
+
+    .service-card:hover {
+        transform: translateY(-6px);
+    }
+
+    .service-card h3 {
+        margin-bottom: 10px;
+        font-size: 20px;
+    }
+
+    .service-card p {
+        font-size: 14px;
+        color: #555;
+    }
+
+    /* BOOK BUTTON */
+    .book-btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 20px;
+        background: #25D366;
+        color: #fff;
+        font-weight: bold;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+
+    .book-btn:hover {
+        background: #1ebe5d;
+    }

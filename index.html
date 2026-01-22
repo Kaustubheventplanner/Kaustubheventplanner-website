@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaustubh Event Services Row</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER BACKGROUND */
+.main-header {
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://media.istockphoto.com/id/479977238/photo/table-setting-for-an-event-party-or-wedding-reception.jpg?s=612x612&w=0&k=20&c=yIKLzW7wMydqmuItTTtUGS5cYTmrRGy0rXk81AltdTA=") center/cover no-repeat;
+
+    height: 600px;
+}
+
+/* HEADER CONTAINER */
+.header-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 25px;
+
+    display: flex;
+    align-items: flex-start;  /* top */
+    justify-content: space-between;
+}
+
+/* LOGO AREA */
+.logo-area {
+    display: flex;
+}
+
+/* CLICKABLE LOGO */
+.logo-link {
+    display: flex;
+    flex-direction: column;   /* 👈 stack logo + text */
+    align-items: flex-start;  /* left aligned */
+    gap: 6px;
+
+    color: white;
+    text-decoration: none;
+}
+
+/* LOGO SIZE */
+.logo-area img {
+    height: 38px;
+    width: auto;
+}
+
+/* SITE NAME BELOW LOGO */
+.logo-link span {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+
+/* NAVBAR */
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #ffd700;
+}
+
+/* CONTENT */
+.content {
+	font-size: 25px;
+    padding: 100px;
+    text-align: center;
+	color: White;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .main-header {
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .navbar a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+
+    .logo-area span {
+        font-size: 18px;
+    }
+
+    .logo-area img {
+        height: 45px;
+    }
+	
+}
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        margin: 0;
+        padding: 0;
+    }
+
+    h2 {
+        text-align: center;
+        margin: 40px 0 20px;
+        font-size: 32px;
+		background: White;
+    }
+
+    /* FLEX ROW CONTAINER */
+    .services-row {
+        display: flex;
+        flex-direction: row;       /* horizontal row */
+        flex-wrap: nowrap;         /* keep in single row */
+        gap: 20px;                 /* space between cards */
+        padding: 0 20px;
+        overflow-x: auto;          /* horizontal scroll if screen too small */
+        scrollbar-width: thin;
+    }
+
+    /* SERVICE CARD */
+    .service-card {
+        flex: 0 0 250px;           /* fixed width so cards don’t shrink */
+        background: #fff;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+        transition: transform 0.3s;
+    }
+
+    .service-card:hover {
+        transform: translateY(-6px);
+    }
+
+    .service-card h3 {
+        margin-bottom: 10px;
+        font-size: 20px;
+    }
+
+    .service-card p {
+        font-size: 14px;
+        color: #555;
+    }
+
+    /* BOOK BUTTON */
+    .book-btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 20px;
+        background: #25D366;
+        color: #fff;
+        font-weight: bold;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+
+    .book-btn:hover {
+        background: #1ebe5d;
+    }
+	  footer { background: #222; padding: 20px; text-align: center; color: #fff; margin-top: 40px; }
+
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+    <header class="main-header">
+        <div class="header-container">
+
+            <!-- LEFT: Logo + Site Name -->
+            <div class="logo-area">
+			<a href="index.html" class="logo-link">
+                <img src="logo.png" alt="Kaustubh Logo"> 
+                <span>Kaustubh Event Management</span>
+            </div>
+
+            <!-- RIGHT: NAVBAR -->
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="service.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+		 <!-- PAGE CONTENT (sample) -->
+    <section class="content">
+        <h1>Welcome to Kaustubh Event Management</h1>
+        <p>We plan weddings, corporate events, birthdays & more.</p>
+    </section>
+	</header>
+
+<div class="services-row">
+    <div class="service-card">
+	<a href="wedding.html" class="service-link">
+        <h3>💍 Wedding Events</h3>
+        <p>Complete wedding planning & decoration.</p>
+        <a href="contact.html" class="book-btn">Book Now</a>
+    </div>
+
+    <div class="service-card">
+	<a href="baby.html" class="service-link">
+        <h3>🏢 Baby Showers</h3>
+        <p>Theme-based baby shower arrangements.</p>
+        <a href="contact.html" class="book-btn">Book Now</a>
+    </div>
+
+    <div class="service-card">
+	<a href="birthday.html" class="service-link">
+        <h3>🎂 Birthday Parties</h3>
+        <p>Fun & memorable birthday celebrations.</p>
+        <a href="contact.html" class="book-btn">Book Now</a>
+    </div>
+
+    <div class="service-card">
+	<a href="school.html" class="service-link">
+        <h3>🏢 Schools Function/Exhibition</h3>
+        <p>Professional exhibition setup & management.</p>
+        <a href="contact.html" class="book-btn">Book Now</a>
+    </div>
+
+    <div class="service-card">
+	<a href="Corporate.html" class="service-link">
+        <h3>🏢 Corporate Events</h3>
+        <p>Stage, sound & lighting arrangements.</p>
+        <a href="Contact.html" class="book-btn">Book Now</a>
+    </div>
+	
+	<div class="service-card">
+	<a href="concert.html" class="service-link">
+        <h3>🏢 Concerts</h3>
+        <p>Stage, sound & lighting arrangements.</p>
+        <a href="contact.html" class="book-btn">Book Now</a>
+    </div>
+	
+
+    <div class="service-card">
+	<a href="other.html" class="service-link">
+        <h3>🏢 Other Event</h3>
+        <p>Corporate, engagement & special events.</p>
+        <a href="contact.html" class="book-btn">Book Now</a>
+    </div>
+</div>
+
+	  <footer>
+        © 2025 Kaustubh Event Management. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
+
+
+
+   
